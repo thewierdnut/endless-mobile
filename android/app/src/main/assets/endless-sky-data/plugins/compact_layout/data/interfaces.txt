@@ -736,7 +736,7 @@ interface "info panel"
 		to 6000 41 top right
 
 	visible if "ship tab"
-	button R
+	button r
 		from 0 40 top left
 		to 250 70 top left
 	sprite "ui/ship tab"
